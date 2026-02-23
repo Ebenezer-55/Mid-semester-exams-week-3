@@ -1,0 +1,8 @@
+char status;
+cout << "Enter attendance (P/A/L): ";
+cin >> status;
+
+while(status != 'P' && status != 'A' && status != 'L') {
+    cout << "Invalid input. Enter P, A or L: ";
+    cin >> status;
+}
